@@ -1,0 +1,5 @@
+<resources>
+    <color name="vault_bg">#101318</color>
+    <color name="vault_surface">#19202A</color>
+    <color name="vault_accent">#4FD1C5</color>
+</resources>
